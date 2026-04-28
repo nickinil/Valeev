@@ -1,0 +1,20 @@
+[
+  {
+    "login": "torvalds",
+    "name": "Linus Torvalds",
+    "html_url": "https://github.com/torvalds",
+    "public_repos": 9,
+    "followers": 240000,
+    "location": "Portland, OR",
+    "bio": "Creator of Linux and Git"
+  },
+  {
+    "login": "octocat",
+    "name": "The Octocat",
+    "html_url": "https://github.com/octocat",
+    "public_repos": 8,
+    "followers": 15000,
+    "location": "San Francisco",
+    "bio": "GitHub mascot"
+  }
+]
